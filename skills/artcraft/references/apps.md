@@ -1,0 +1,54 @@
+# Каталог ArtCraft
+
+Проверено 2026-12-15 по getartcraft.com, craft.wiki, github.com/storytold. Статусы и версии быстро устаревают —
+перепроверяй скриптом `scripts/check-versions.ps1`.
+
+Официальные приложения (getartcraft.com/apps). Репозиторий: `github.com/storytold/<repo>`.
+
+| Приложение | Аналог | Статус | MCP-команда | Репо |
+|---|---|---|---|---|
+| PhotoCraft | Photoshop (PSD/PSB) | early alpha, v0.24.6 | `photocraft-cli mcp --automation-read-root <dir> --automation-write-root <dir>` | photocraft |
+| VectorCraft | Illustrator | in development, v0.25.3 | `vectorcraft-cli mcp` | vectorcraft |
+| EffectCraft | After Effects | in development, v0.26.0 | `effectcraft-cli mcp` (live: `--bridge <port>`) | effectcraft |
+| FilmCraft | Premiere | in development, v0.21.1 | `filmcraft-cli mcp` | filmcraft |
+| AniCraft | Animate | early alpha, v0.3.0 | `anicraft-cli mcp` | AniCraft (регистр не подтверждён) |
+| LightCraft | Lightroom | in development, v0.23.0 | `lightcraft-cli mcp <папка фото>` | lightcraft |
+| PdfCraft | Acrobat | early alpha, v0.23.2 | `pdfcraft-cli mcp --root <dir>` | pdfcraft |
+| DesignCraft | InDesign | in development, v0.22.0 | `designcraft-cli mcp` | designcraft |
+| FigCraft | Figma | early alpha, v0.20.0 | `figcraft-cli mcp` | figcraft |
+| TextureCraft | Substance Painter | in development, v0.7.3 | `texturecraft-cli mcp --read-root <dir> --write-root <dir>` | texturecraft |
+| MaterialCraft | Substance Designer | in development, v0.5.0 | `materialcraft-cli mcp --read-root <dir> --write-root <dir>` | materialcraft |
+| SoundCraft | DAW | in development, v0.21.0 | `soundcraft-cli mcp` | soundcraft |
+| WordCraft | Word | in development, v0.21.0 | `wordcraft-cli mcp` | wordcraft |
+| DeckCraft | PowerPoint | in development, v0.20.0 | `deckcraft-cli mcp` | deckcraft |
+| GridCraft | Excel | in development, v0.20.0 | `gridcraft-cli mcp` | gridcraft |
+| CADCraft | AutoCAD (DWG/DXF, LISP) | in development, v0.21.0 | `cadcraft-cli mcp` | cadcraft |
+| Craft Anything | исследование и создание софта | early alpha, v0.7.0 | `craft-anything-cli mcp` | craft-anything |
+
+Инфраструктура: ArtCraft Launcher (установка/обновление, `storytold/craft-launcher`, v0.21.0), ArtCraft Studio (AI image/video, app.getartcraft.com).
+
+Community-приложения:
+
+| Приложение | Что | MCP-команда | Репо |
+|---|---|---|---|
+| SolidCraft | параметрический 3D CAD, Tangency Labs, v0.65.0 | `solidcraft-cli mcp` (live: `--connect 127.0.0.1:27878`, HTTP: `--http`) | github.com/tangency-labs/solidcraft, docs.solidcraft.io |
+| MailCraft | почта | `mailcraft-cli mcp` | не подтверждён |
+| NoteCraft | заметки | не подтверждено | не подтверждён |
+| LoopCraft | (не уточнено) | `loopcraft-cli mcp` | не подтверждён |
+| StencilCraft | (не уточнено) | `stencilcraft-cli mcp` | не подтверждён |
+| FontCraft | менеджер шрифтов | не подтверждено | storytold/fontcraft |
+
+## Документация
+
+- Подключение ИИ: https://craft.wiki/apps/connect-ai/overview/ , /find-your-app/ , /claude-code/ , /troubleshooting/
+- Per-app: `https://craft.wiki/apps/<app>/ai-agents/` (PhotoCraft и CADCraft — `/automation/`)
+- MCP-контракты: `docs/mcp.md` в репозитории приложения (photocraft, solidcraft подтверждены)
+- PhotoCraft control protocol: storytold/photocraft/docs/control-protocol.md
+- Релизы: `https://github.com/<org>/<repo>/releases`, API `https://api.github.com/repos/<org>/<repo>/releases/latest`
+
+## Установки пользователя
+
+Windows (на 2026-12-15): всё в `F:\art\<App>\` — AniCraft, CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft,
+FilmCraft, PdfCraft, PhotoCraft, SolidCraft, VectorCraft. Все версии актуальны на эту дату.
+
+macOS: путь не известен — при первом использовании найти скриптом или спросить, потом дописать сюда.
