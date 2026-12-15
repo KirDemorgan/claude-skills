@@ -51,4 +51,12 @@ Community-приложения:
 Windows (на 2026-12-15): всё в `F:\art\<App>\` — AniCraft, CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft,
 FilmCraft, PdfCraft, PhotoCraft, SolidCraft, VectorCraft. Все версии актуальны на эту дату.
 
+Зарегистрированы в Claude Code (`--scope user`), все `Connected`:
+- `photocraft`, `vectorcraft`, `anicraft`, `figcraft`, `designcraft`, `deckcraft`, `pdfcraft`, `cadcraft` —
+  `<app>-cli mcp --automation-read-root C:\Users\XABAR\RustroverProjects --automation-write-root C:\Users\XABAR\RustroverProjects`;
+- `effectcraft`, `filmcraft` — `<app>-cli mcp` без ограничений (у EffectCraft ограничение папок отключает скрипты);
+- `solidcraft` — `--allow-path` на `bambu projects` на рабочем столе; `solidcraft-live` — то же + `--connect 127.0.0.1:27878`.
+
+Нужна другая папка — перерегистрировать сервер или попросить пользователя положить файлы внутрь RustroverProjects.
+
 macOS: путь не известен — при первом использовании найти скриптом или спросить, потом дописать сюда.
