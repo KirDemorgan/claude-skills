@@ -59,4 +59,20 @@ FilmCraft, PdfCraft, PhotoCraft, SolidCraft, VectorCraft. Все версии а
 
 Нужна другая папка — перерегистрировать сервер или попросить пользователя положить файлы внутрь RustroverProjects.
 
-macOS: путь не известен — при первом использовании найти скриптом или спросить, потом дописать сюда.
+macOS (на 2026-12-20): приложения в `/Applications/<App>.app`, обновляются через ArtCraft Launcher (может обновить посреди сессии).
+
+| Приложение | Версия | CLI |
+|---|---|---|
+| WordCraft | 0.21.0 | `/Applications/WordCraft.app/Contents/MacOS/wordcraft-cli` |
+| FigCraft | 0.21.0 | `/Applications/FigCraft.app/Contents/MacOS/figcraft-cli` |
+| DeckCraft | 0.20.0 | в .app CLI нет; отдельный `~/Downloads/deckcraft-cli/unpacked/deckcraft-cli-0.20.0-macos-universal/deckcraft-cli` |
+| FilmCraft | 0.21.1 | в .app CLI нет |
+| PdfCraft | 0.23.2 | в .app CLI нет |
+| ArtCraft Launcher | 0.21.0 | шлюз `/Applications/ArtCraft Launcher.app/Contents/MacOS/craft-ai-mcp` |
+
+Зарегистрирован в Claude Code (`--scope user`): `deckcraft` — `deckcraft-cli mcp --connect 7990`, работает только при открытом
+окне `DeckCraft --control 7990`. Остальные приложения на macOS как MCP не зарегистрированы: WordCraft удобно вызывать CLI напрямую
+(см. [wordcraft.md](wordcraft.md)).
+
+PowerShell на macOS не установлен, поэтому `check-versions.ps1` не запускается: версию смотреть `<app>-cli --version`
+или `defaults read /Applications/<App>.app/Contents/Info.plist CFBundleShortVersionString`, последнюю — через GitHub API.

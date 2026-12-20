@@ -10,6 +10,7 @@ ArtCraft — семейство нативных open-source приложени�
 Приложения быстро развиваются (большинство в early alpha / in development): **инструменты, флаги и версии меняются постоянно**.
 
 Каталог приложений, команды запуска и ссылки на документацию: [references/apps.md](references/apps.md).
+WordCraft из CLI (Markdown → .docx с картинками, стили, проверка рендером): [references/wordcraft.md](references/wordcraft.md).
 
 ## 1. Выбор инструмента под задачу
 
@@ -57,7 +58,8 @@ ArtCraft — семейство нативных open-source приложени�
 1. `$ARTCRAFT_HOME` — если задан, это корень установки (можно несколько через разделитель PATH).
 2. Windows-машина Александра: **`F:\art\<App>\<app>-cli.exe`** (рядом лежит GUI `<app>.exe`).
 3. Стандартные места: `%LOCALAPPDATA%\Programs\ArtCraft\<App>\` (per-user), `C:\Program Files\ArtCraft\<App>\` (all users);
-   macOS — `/Applications`, `~/Applications`, `~/Tools`, Homebrew-префиксы.
+   macOS — `/Applications/<App>.app/Contents/MacOS/<app>-cli` (CLI есть не во всех .app), `~/Applications`, `~/Tools`, Homebrew-префиксы.
+   Известные установки на машинах Александра — в разделе «Установки пользователя» [references/apps.md](references/apps.md).
 4. Если не нашёл — **спроси пользователя путь**, не делай вывод «не установлено».
 
 В PATH CLI не попадают — путь в командах всегда полный.
